@@ -15,7 +15,7 @@ def muat_model():
 
 model = muat_model()
 data = pd.read_csv(ROOT / "data/penguins.csv")
-st.html("""
+st.markdown("""
 <style>
 .stMainBlockContainer {padding-top:3.7rem;max-width:850px}
 .kutub {position:relative;background:#10394b;color:white;border-radius:20px;
@@ -47,7 +47,7 @@ st.html("""
 <circle cx="128" cy="61" r="6" fill="white"/><circle cx="127" cy="61" r="3"/>
 <path fill="#214555" d="M149 91Q170 92 181 144Q151 128 149 91"/>
 </svg></div>
-""")
+""", unsafe_allow_html=True)
 
 prediksi, eksplorasi = st.tabs(["Prediksi spesies", "Eksplorasi data"])
 with prediksi:
