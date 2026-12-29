@@ -2,7 +2,7 @@
 
 Bisakah pelajar membedakan Adelie, Chinstrap, dan Gentoo dari ukuran tubuh? Aplikasi Streamlit ini memprediksi `species` berdasarkan panjang paruh, kedalaman paruh, panjang sirip (mm), serta massa tubuh (g).
 
-**Aplikasi publik:** belum dipublikasikan. Lihat [langkah publikasi](PUBLIKASI.md).
+**[Buka aplikasi di Streamlit Community Cloud](https://penguin-ml-hilmy16.streamlit.app/)** · [Repositori GitHub](https://github.com/hilmy16/penguin-ml)
 
 ## Data dan temuan
 
